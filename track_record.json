@@ -328,6 +328,36 @@
       "source": "optimism",
       "status": "open",
       "ticker": "A17U.SI"
+    },
+    {
+      "benchmark": "^STI",
+      "benchmark_entry": 4998.68994140625,
+      "entry_date": "2026-12-01",
+      "entry_price": 8.86,
+      "entry_signals": {
+        "accumulation_score": 80.8,
+        "buy_ratio": 58.6,
+        "cmf": 0.254,
+        "confidence": 98.7,
+        "entry_score": 74.4,
+        "macd_cross": "bull",
+        "market_risk": "AMBER",
+        "regime": "transitional",
+        "rel_volume": 2.63,
+        "rsi": 66.0,
+        "smart_money_score": 85.8,
+        "stop_loss": 8.09,
+        "target1": 10.015,
+        "target2": 10.785,
+        "trend": "up"
+      },
+      "id": "smart:H78.SI:2026-12-01",
+      "market": "SG",
+      "name": "Hongkong Land",
+      "result": null,
+      "source": "smart",
+      "status": "open",
+      "ticker": "H78.SI"
     }
   ],
   "version": 1
