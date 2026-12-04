@@ -358,6 +358,29 @@
       "source": "smart",
       "status": "open",
       "ticker": "H78.SI"
+    },
+    {
+      "benchmark": "^GSPC",
+      "benchmark_entry": 7405.97998046875,
+      "entry_date": "2026-12-03",
+      "entry_price": 424.76,
+      "entry_signals": {
+        "fair_price_50": 702.3553,
+        "macd_cross": "bull",
+        "market_risk": "AMBER",
+        "optimism_pct": 9.4,
+        "regime": "trending",
+        "rsi": 62.7,
+        "smart_money_score": 65.2,
+        "trend": "up"
+      },
+      "id": "optimism:TSLA:2026-12-03",
+      "market": "US",
+      "name": "Tesla",
+      "result": null,
+      "source": "optimism",
+      "status": "open",
+      "ticker": "TSLA"
     }
   ],
   "version": 1
