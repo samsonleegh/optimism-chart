@@ -255,9 +255,27 @@
       "id": "optimism:S08.SI:2026-11-11",
       "market": "SG",
       "name": "Singapore Post",
-      "result": null,
+      "result": {
+        "diagnosis": [
+          "The whole market fell (-6.9%) over the window \u2014 a risk-off tape the entry didn't account for."
+        ],
+        "metrics": {
+          "alpha_pct": -7.85,
+          "bench_ret_pct": -6.9,
+          "current_date": "2026-12-10",
+          "current_price": 0.26,
+          "days_held": 20,
+          "hit_stop": false,
+          "hit_t1": false,
+          "max_drawdown_pct": -18.03,
+          "max_gain_pct": 0.0,
+          "ret_pct": -14.75
+        },
+        "settled_date": "2026-12-10",
+        "verdict": "MISS"
+      },
       "source": "optimism",
-      "status": "open",
+      "status": "closed",
       "ticker": "S08.SI"
     },
     {
