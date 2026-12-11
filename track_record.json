@@ -25,9 +25,30 @@
       "id": "smart:C6L.SI:2026-11-12",
       "market": "SG",
       "name": "Singapore Airlines",
-      "result": null,
+      "result": {
+        "diagnosis": [
+          "Price hit the planned stop-loss during the window.",
+          "The whole market fell (-8.65%) over the window \u2014 a risk-off tape the entry didn't account for.",
+          "Market-risk meter was AMBER at entry \u2014 conviction signal fired into a shaky tape.",
+          "RSI was already hot (76) at entry \u2014 the move may have been chased near a short-term top."
+        ],
+        "metrics": {
+          "alpha_pct": 1.62,
+          "bench_ret_pct": -8.65,
+          "current_date": "2026-12-11",
+          "current_price": 6.74,
+          "days_held": 20,
+          "hit_stop": true,
+          "hit_t1": false,
+          "max_drawdown_pct": -12.97,
+          "max_gain_pct": -0.41,
+          "ret_pct": -7.03
+        },
+        "settled_date": "2026-12-11",
+        "verdict": "MISS"
+      },
       "source": "smart",
-      "status": "open",
+      "status": "closed",
       "ticker": "C6L.SI"
     },
     {
@@ -48,9 +69,29 @@
       "id": "optimism:M44U.SI:2026-11-12",
       "market": "SG",
       "name": "Mapletree Logistics Trust",
-      "result": null,
+      "result": {
+        "diagnosis": [
+          "The whole market fell (-8.65%) over the window \u2014 a risk-off tape the entry didn't account for.",
+          "Market-risk meter was AMBER at entry \u2014 conviction signal fired into a shaky tape.",
+          "Entered in a <b>ranging</b> regime, where breakouts often fail and the trend-following read is weaker."
+        ],
+        "metrics": {
+          "alpha_pct": -3.17,
+          "bench_ret_pct": -8.65,
+          "current_date": "2026-12-11",
+          "current_price": 0.97,
+          "days_held": 20,
+          "hit_stop": false,
+          "hit_t1": false,
+          "max_drawdown_pct": -12.27,
+          "max_gain_pct": 0.91,
+          "ret_pct": -11.82
+        },
+        "settled_date": "2026-12-11",
+        "verdict": "MISS"
+      },
       "source": "optimism",
-      "status": "open",
+      "status": "closed",
       "ticker": "M44U.SI"
     },
     {
@@ -71,9 +112,29 @@
       "id": "optimism:AJBU.SI:2026-11-12",
       "market": "SG",
       "name": "Keppel DC REIT",
-      "result": null,
+      "result": {
+        "diagnosis": [
+          "The whole market fell (-8.65%) over the window \u2014 a risk-off tape the entry didn't account for.",
+          "Market-risk meter was AMBER at entry \u2014 conviction signal fired into a shaky tape.",
+          "Entered in a <b>ranging</b> regime, where breakouts often fail and the trend-following read is weaker."
+        ],
+        "metrics": {
+          "alpha_pct": -0.11,
+          "bench_ret_pct": -8.65,
+          "current_date": "2026-12-11",
+          "current_price": 1.98,
+          "days_held": 20,
+          "hit_stop": false,
+          "hit_t1": false,
+          "max_drawdown_pct": -10.14,
+          "max_gain_pct": 1.38,
+          "ret_pct": -8.76
+        },
+        "settled_date": "2026-12-11",
+        "verdict": "MISS"
+      },
       "source": "optimism",
-      "status": "open",
+      "status": "closed",
       "ticker": "AJBU.SI"
     },
     {
@@ -319,9 +380,29 @@
       "id": "optimism:G13.SI:2026-11-12",
       "market": "SG",
       "name": "Genting Singapore",
-      "result": null,
+      "result": {
+        "diagnosis": [
+          "The whole market fell (-8.65%) over the window \u2014 a risk-off tape the entry didn't account for.",
+          "Market-risk meter was AMBER at entry \u2014 conviction signal fired into a shaky tape.",
+          "Entered in a <b>ranging</b> regime, where breakouts often fail and the trend-following read is weaker."
+        ],
+        "metrics": {
+          "alpha_pct": -7.74,
+          "bench_ret_pct": -8.65,
+          "current_date": "2026-12-11",
+          "current_price": 0.51,
+          "days_held": 20,
+          "hit_stop": false,
+          "hit_t1": false,
+          "max_drawdown_pct": -18.03,
+          "max_gain_pct": -3.28,
+          "ret_pct": -16.39
+        },
+        "settled_date": "2026-12-11",
+        "verdict": "MISS"
+      },
       "source": "optimism",
-      "status": "open",
+      "status": "closed",
       "ticker": "G13.SI"
     },
     {
