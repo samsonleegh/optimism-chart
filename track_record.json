@@ -573,9 +573,28 @@
       "id": "optimism:A17U.SI:2026-11-16",
       "market": "SG",
       "name": "CapitaLand Ascendas REIT",
-      "result": null,
+      "result": {
+        "diagnosis": [
+          "The whole market fell (-8.44%) over the window \u2014 a risk-off tape the entry didn't account for.",
+          "Market-risk meter was AMBER at entry \u2014 conviction signal fired into a shaky tape."
+        ],
+        "metrics": {
+          "alpha_pct": 2.61,
+          "bench_ret_pct": -8.44,
+          "current_date": "2026-12-15",
+          "current_price": 2.1,
+          "days_held": 20,
+          "hit_stop": false,
+          "hit_t1": false,
+          "max_drawdown_pct": -8.97,
+          "max_gain_pct": 1.35,
+          "ret_pct": -5.83
+        },
+        "settled_date": "2026-12-15",
+        "verdict": "MISS"
+      },
       "source": "optimism",
-      "status": "open",
+      "status": "closed",
       "ticker": "A17U.SI"
     },
     {
