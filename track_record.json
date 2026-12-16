@@ -672,6 +672,29 @@
       "source": "optimism",
       "status": "open",
       "ticker": "CMG"
+    },
+    {
+      "benchmark": "^GSPC",
+      "benchmark_entry": 6984.580078125,
+      "entry_date": "2026-12-14",
+      "entry_price": 287.52,
+      "entry_signals": {
+        "fair_price_50": 338.856,
+        "macd_cross": "bear",
+        "market_risk": "RED",
+        "optimism_pct": 24.3,
+        "regime": "trending",
+        "rsi": 65.8,
+        "smart_money_score": 65.4,
+        "trend": "up"
+      },
+      "id": "optimism:MCD:2026-12-14",
+      "market": "US",
+      "name": "McDonald's",
+      "result": null,
+      "source": "optimism",
+      "status": "open",
+      "ticker": "MCD"
     }
   ],
   "version": 1
