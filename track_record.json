@@ -741,6 +741,52 @@
       "source": "optimism",
       "status": "open",
       "ticker": "ORCL"
+    },
+    {
+      "benchmark": "^GSPC",
+      "benchmark_entry": 7301.330078125,
+      "entry_date": "2026-12-18",
+      "entry_price": 168.85,
+      "entry_signals": {
+        "fair_price_50": 209.3414,
+        "macd_cross": "bull",
+        "market_risk": "GREEN",
+        "optimism_pct": 21.2,
+        "regime": "transitional",
+        "rsi": 54.0,
+        "smart_money_score": 67.8,
+        "trend": "mixed"
+      },
+      "id": "optimism:QCOM:2026-12-18",
+      "market": "US",
+      "name": "Qualcomm",
+      "result": null,
+      "source": "optimism",
+      "status": "open",
+      "ticker": "QCOM"
+    },
+    {
+      "benchmark": "^GSPC",
+      "benchmark_entry": 7301.330078125,
+      "entry_date": "2026-12-18",
+      "entry_price": 26.62,
+      "entry_signals": {
+        "fair_price_50": 32.4281,
+        "macd_cross": "bear",
+        "market_risk": "GREEN",
+        "optimism_pct": 21.2,
+        "regime": "trending",
+        "rsi": 60.2,
+        "smart_money_score": 65.9,
+        "trend": "up"
+      },
+      "id": "optimism:CMCSA:2026-12-18",
+      "market": "US",
+      "name": "Comcast",
+      "result": null,
+      "source": "optimism",
+      "status": "open",
+      "ticker": "CMCSA"
     }
   ],
   "version": 1
