@@ -695,6 +695,29 @@
       "source": "optimism",
       "status": "open",
       "ticker": "MCD"
+    },
+    {
+      "benchmark": "^STI",
+      "benchmark_entry": 4705.43017578125,
+      "entry_date": "2026-12-18",
+      "entry_price": 0.535,
+      "entry_signals": {
+        "fair_price_50": 0.6843,
+        "macd_cross": "bull",
+        "market_risk": "AMBER",
+        "optimism_pct": 16.4,
+        "regime": "transitional",
+        "rsi": 50.3,
+        "smart_money_score": 70.9,
+        "trend": "mixed"
+      },
+      "id": "optimism:G13.SI:2026-12-18",
+      "market": "SG",
+      "name": "Genting Singapore",
+      "result": null,
+      "source": "optimism",
+      "status": "open",
+      "ticker": "G13.SI"
     }
   ],
   "version": 1
