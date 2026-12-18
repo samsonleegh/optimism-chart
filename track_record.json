@@ -718,6 +718,29 @@
       "source": "optimism",
       "status": "open",
       "ticker": "G13.SI"
+    },
+    {
+      "benchmark": "^GSPC",
+      "benchmark_entry": 7295.89013671875,
+      "entry_date": "2026-12-18",
+      "entry_price": 120.0853,
+      "entry_signals": {
+        "fair_price_50": 189.0859,
+        "macd_cross": "bull",
+        "market_risk": "GREEN",
+        "optimism_pct": -1.9,
+        "regime": "trending",
+        "rsi": 59.0,
+        "smart_money_score": 65.4,
+        "trend": "mixed"
+      },
+      "id": "optimism:ORCL:2026-12-18",
+      "market": "US",
+      "name": "Oracle",
+      "result": null,
+      "source": "optimism",
+      "status": "open",
+      "ticker": "ORCL"
     }
   ],
   "version": 1
