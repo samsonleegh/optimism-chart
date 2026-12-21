@@ -787,6 +787,29 @@
       "source": "optimism",
       "status": "open",
       "ticker": "CMCSA"
+    },
+    {
+      "benchmark": "^GSPC",
+      "benchmark_entry": 7324.4599609375,
+      "entry_date": "2026-12-21",
+      "entry_price": 141.685,
+      "entry_signals": {
+        "fair_price_50": 237.1603,
+        "macd_cross": "bull",
+        "market_risk": "GREEN",
+        "optimism_pct": 11.3,
+        "regime": "transitional",
+        "rsi": 46.4,
+        "smart_money_score": 66.1,
+        "trend": "mixed"
+      },
+      "id": "optimism:NVDA:2026-12-21",
+      "market": "US",
+      "name": "NVIDIA",
+      "result": null,
+      "source": "optimism",
+      "status": "open",
+      "ticker": "NVDA"
     }
   ],
   "version": 1
