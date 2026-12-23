@@ -863,6 +863,29 @@
       "source": "optimism",
       "status": "open",
       "ticker": "NFLX"
+    },
+    {
+      "benchmark": "^STI",
+      "benchmark_entry": 4784.4501953125,
+      "entry_date": "2026-12-23",
+      "entry_price": 1.14,
+      "entry_signals": {
+        "fair_price_50": 1.3585,
+        "macd_cross": "bull",
+        "market_risk": "GREEN",
+        "optimism_pct": 11.8,
+        "regime": "transitional",
+        "rsi": 57.7,
+        "smart_money_score": 73.2,
+        "trend": "mixed"
+      },
+      "id": "optimism:N2IU.SI:2026-12-23",
+      "market": "SG",
+      "name": "Mapletree Pan Asia Commercial Trust",
+      "result": null,
+      "source": "optimism",
+      "status": "open",
+      "ticker": "N2IU.SI"
     }
   ],
   "version": 1
