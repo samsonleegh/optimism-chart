@@ -886,6 +886,29 @@
       "source": "optimism",
       "status": "open",
       "ticker": "N2IU.SI"
+    },
+    {
+      "benchmark": "^STI",
+      "benchmark_entry": 4822.10009765625,
+      "entry_date": "2026-12-28",
+      "entry_price": 4.07,
+      "entry_signals": {
+        "fair_price_50": 4.5474,
+        "macd_cross": "bull",
+        "market_risk": "GREEN",
+        "optimism_pct": 15.4,
+        "regime": "ranging",
+        "rsi": 61.7,
+        "smart_money_score": 65.8,
+        "trend": "up"
+      },
+      "id": "optimism:C2PU.SI:2026-12-28",
+      "market": "SG",
+      "name": "ParkwayLife REIT",
+      "result": null,
+      "source": "optimism",
+      "status": "open",
+      "ticker": "C2PU.SI"
     }
   ],
   "version": 1
